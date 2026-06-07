@@ -1,0 +1,25 @@
+{
+  "competition": null,
+  "problem_meta": {
+    "letter": null,
+    "title": null,
+    "deadline": null
+  },
+  "team": {
+    "mode": "solo_plus_agents",
+    "members": []
+  },
+  "inputs": {
+    "problem_files": [],
+    "attachment_dirs": []
+  },
+  "current_stage": 1,
+  "quality_mode": "championship_audit",
+  "implementation": {
+    "default_language": "python",
+    "optional_languages": ["matlab"]
+  },
+  "stages": {},
+  "scores": {},
+  "events": []
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Math Modeling Skill"
+  short_description: "面向国赛与美赛的问答式审计建模与LaTeX论文工作流"
+  default_prompt: "Use $math-modeling-skill to guide a CUMCM or MCM/ICM modeling contest workflow from kickoff to audited LaTeX submission."
+policy:
+  allow_implicit_invocation: true

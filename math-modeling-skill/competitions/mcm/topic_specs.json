@@ -1,0 +1,11 @@
+{
+  "competition": "mcm",
+  "letters": {
+    "A": {"label": "A", "typical_type": "continuous/mechanism", "expected_subquestions": 4},
+    "B": {"label": "B", "typical_type": "discrete/optimization", "expected_subquestions": 4},
+    "C": {"label": "C", "typical_type": "data-analysis", "expected_subquestions": 5},
+    "D": {"label": "D", "typical_type": "network/operations", "expected_subquestions": 5},
+    "E": {"label": "E", "typical_type": "environment/interdisciplinary", "expected_subquestions": 5},
+    "F": {"label": "F", "typical_type": "policy/communication", "expected_subquestions": 5}
+  }
+}

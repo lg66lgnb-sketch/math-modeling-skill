@@ -1,0 +1,30 @@
+# Local research clones; not part of the distributable skill.
+source-repos/
+
+# Python caches and local environments.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Contest workspaces and generated outputs.
+/contest/
+/CUMCM_Workspace/
+/MCM_Workspace/
+/state/
+/planning/
+/methods/
+/code/
+/results/
+/robustness/
+/paper/
+/figures/
+/tables/
+/audits/
+/workspace/
+/scratch/
+
+# OS/editor noise.
+.DS_Store
+.idea/
+.vscode/

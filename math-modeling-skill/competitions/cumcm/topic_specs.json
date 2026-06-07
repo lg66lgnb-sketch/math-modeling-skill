@@ -1,0 +1,10 @@
+{
+  "competition": "cumcm",
+  "letters": {
+    "A": {"label": "A", "typical_type": "optimization/mechanism", "expected_subquestions": 4},
+    "B": {"label": "B", "typical_type": "evaluation/data-analysis", "expected_subquestions": 4},
+    "C": {"label": "C", "typical_type": "data-analysis/prediction", "expected_subquestions": 4},
+    "D": {"label": "D", "typical_type": "operations/engineering", "expected_subquestions": 4},
+    "E": {"label": "E", "typical_type": "open innovation", "expected_subquestions": 3}
+  }
+}

@@ -1,0 +1,30 @@
+\documentclass[12pt,a4paper]{ctexart}
+\usepackage{amsmath,amssymb,booktabs,graphicx,float,geometry}
+\geometry{left=3.2cm,right=3.2cm,top=2.5cm,bottom=2.5cm}
+\title{论文标题}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+摘要待补充。所有数值结论必须来自 \texttt{frozen\_numbers.json}。
+\par\textbf{关键词：} 关键词1；关键词2；关键词3
+\end{abstract}
+\section{问题重述}
+\input{sections/problem_restatement.tex}
+\section{问题分析}
+\input{sections/problem_analysis.tex}
+\section{模型假设与符号说明}
+\input{sections/foundation.tex}
+\section{模型建立与求解}
+\input{sections/models.tex}
+\section{灵敏度分析}
+\input{sections/robustness.tex}
+\section{模型评价与推广}
+\input{sections/evaluation.tex}
+\section{参考文献}
+\input{sections/references.tex}
+\appendix
+\section{附录}
+\input{sections/appendix.tex}
+\end{document}
